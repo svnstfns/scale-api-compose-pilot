@@ -31,7 +31,7 @@ dependencies = [
     "pyyaml>=6.0", 
     "websocket-client>=1.0.0",
     "zeroconf>=0.131.0",
-    "requests>=2.25.0",
+    "requests>=2.32.5",
     "keyring>=23.0.0",
 ]
 
